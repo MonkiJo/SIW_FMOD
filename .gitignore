@@ -1,11 +1,15 @@
-# Generated
-Cache/
+# FMOD local / generated files
+.cache/
+.user/
+.unsaved/
+
+# Generated bank builds (only ignore if your workflow allows)
 Build/
+Builds/
 
 # User-specific
 *.user
 *.workspace
-*.cache
 
 # Temp
 *.tmp
